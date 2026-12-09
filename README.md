@@ -1,26 +1,28 @@
-# MasterFul Builder — Starter Website
+# MasterFul-Builder
 
-This is a basic, single-page website template inspired by https://www.remodelingcontractorsf.com/.
+A production contractor website for MasterFul Builder, a licensed Class B General Building Contractor based in Orinda, CA. Built with plain HTML, CSS, and JavaScript — deployed on Vercel.
+
+**Live site:** https://masterful-builder.vercel.app
+
+## What's included
+
+- Responsive single-page layout with sticky navigation
+- Services directory (home repairs, outdoor builds, appliance installation)
+- Before/after project gallery with real client photos
+- Customer testimonials
+- Quote request form
 
 ## Run locally
 
-Option A (quickest): open `/Users/alexanderumansky/MasterFul Builder/index.html` in your browser.
-
-Option B (simple local server):
-
 ```bash
-cd "/Users/alexanderumansky/MasterFul Builder"
+# Option A — open directly in browser
+open index.html
+
+# Option B — simple local server
 python3 -m http.server 5173
+# then visit http://localhost:5173
 ```
 
-Then visit http://localhost:5173
+## Stack
 
-## Next edits to make
-
-- Replace placeholders:
-  - Phone number
-  - License number
-  - Service area (city/region)
-- Replace “Recent projects” placeholders with real photos and captions.
-- Decide where the “Request a Quote” form should send submissions (email/CRM/backend).
-
+HTML • CSS • JavaScript • Vercel
